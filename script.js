@@ -10,7 +10,7 @@ const projects = [
     logo: "assets/dg-motos.webp",
     logoFit: "contain",
     status: "vendido",
-    desc: "Site institucional, catálogo de motos seminovas e painel de gestão para uma loja de Belo Horizonte. O painel instala como app no celular e controla estoque, fotos, promoções, vendas e configurações. O catálogo vive no banco, então a vitrine nunca quebra.",
+    desc: "Site e sistema de uma loja de motos seminovas em Belo Horizonte. A vitrine mostra o estoque e o painel controla fotos, preço, promoção e venda. O painel instala no celular, então o dono cadastra a moto no mesmo dia que ela chega.",
     stack: ["React 19", "TypeScript", "Vite", "Supabase", "Tailwind", "PWA"],
     site: "https://dg-motos-bh.vercel.app",
     repo: "https://github.com/elberthprofissional/Dg_Motos_BH"
@@ -20,7 +20,7 @@ const projects = [
     logo: "assets/black-diamond.webp",
     logoFit: "contain",
     status: "vendido",
-    desc: "Sistema de agendamento e gestão para a barbearia Black Diamond. O cliente marca corte e barba sem login e confirma pelo WhatsApp. O dono vê a agenda do dia, clientes, financeiro, mensalistas e cupons no painel. Projeto que fiz de ponta a ponta e depois vendi, por isso o código é privado.",
+    desc: "Agenda da Barbearia Black Diamond. O cliente escolhe os serviços, vê os horários livres e confirma no WhatsApp, sem criar conta. O dono enxerga o dia no painel: quem é o próximo, quem já chegou, quanto entrou. Fiz tudo e depois vendi o sistema.",
     stack: ["React 18", "TypeScript", "Vite", "Supabase", "Vercel"],
     site: "",
     repo: ""
@@ -30,7 +30,7 @@ const projects = [
     logo: "assets/naja-tv.webp",
     logoFit: "cover",
     status: "open source",
-    desc: "Launcher para Android TV sem bloatware, no estilo Apple TV: uma fileira de apps, temas com papéis de parede e restauração em uma linha. Fork do CleanYourTV, com ferramentas de debloat em Python e ADB.",
+    desc: "Launcher de Android TV no estilo Apple TV: uma fileira de apps, tema com papel de parede e nenhum app da operadora ocupando a tela. Nasceu de um fork do CleanYourTV, com as ferramentas de limpeza em Python e ADB.",
     stack: ["Java", "Android", "Python", "ADB", "MIT"],
     site: "",
     repo: "https://github.com/elberthmayan/Naja-Tv"
